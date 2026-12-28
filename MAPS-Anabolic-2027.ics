@@ -150,11 +150,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Coo
- kbook p.67)\nLunch: CHIPOTLE CHICKEN & BACON ALFREDO (Meal Prep Cookbook 
- p.22)\nDinner: Tzatziki chicken & Harissa Spiced Rice (Slow Cooker Cookbo
- ok p.31)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Cookbook p.67)\nLunch: 
+ CHIPOTLE CHICKEN & BACON ALFREDO (Meal Prep Cookbook p.22)\nDinner: Tzatz
+ iki chicken & Harissa Spiced Rice (Slow Cooker Cookbook p.31)\nFreeze por
+ tions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -305,11 +308,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: Chipotle brisket breakfast burritos (Slow C
- ooker Cookbook p.75)\nLunch: QUESO CHICKEN & RICE (Meal Prep Cookbook p.2
- 3)\nDinner: Honey Chipotle Chicken Burrito Bowls (Slow Cooker Cookbook p.
- 40)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: Chipotle brisket breakfast burritos (Slow Cooker Cookbook p.75)
+ \nLunch: QUESO CHICKEN & RICE (Meal Prep Cookbook p.23)\nDinner: Honey Ch
+ ipotle Chicken Burrito Bowls (Slow Cooker Cookbook p.40)\nFreeze portions
+  as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -457,11 +463,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Pre
- p Cookbook p.76)\nLunch: CREAMY CHICKEN PESTO PASTA (Meal Prep Cookbook p
- .30)\nDinner: Street taco chicken & chipotle lime rice (Slow Cooker Cookb
- ook p.62)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Prep Cookbook p.76)\nLu
+ nch: CREAMY CHICKEN PESTO PASTA (Meal Prep Cookbook p.30)\nDinner: Street
+  taco chicken & chipotle lime rice (Slow Cooker Cookbook p.62)\nFreeze po
+ rtions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -606,11 +615,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal
-  Prep Cookbook p.74)\nLunch: EVERYTHING BAGEL CHICKEN ALFREDO (Meal Prep 
- Cookbook p.37)\nDinner: Garlic Butter Chicken Alfredo (Slow Cooker Cookbo
- ok p.28)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal Prep Cookbook p.74)
+ \nLunch: EVERYTHING BAGEL CHICKEN ALFREDO (Meal Prep Cookbook p.37)\nDinn
+ er: Garlic Butter Chicken Alfredo (Slow Cooker Cookbook p.28)\nFreeze por
+ tions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -753,11 +765,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookb
- ook p.72)\nLunch: CREAMY FAJITA CHICKEN ORZO (Meal Prep Cookbook p.57)\nD
- inner: Green Enchilada Chicken & Rice Soup (Slow Cooker Cookbook p.25)\nF
- reeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookbook p.72)\nLunch: CR
+ EAMY FAJITA CHICKEN ORZO (Meal Prep Cookbook p.57)\nDinner: Green Enchila
+ da Chicken & Rice Soup (Slow Cooker Cookbook p.25)\nFreeze portions as yo
+ u go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -902,11 +917,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: GREEN CHILI QUESO MAC N CHEESE (Meal Prep Cookbook p
- .29)\nDinner: Lasagna Bowls (Slow Cooker Cookbook p.42)\nFreeze portions 
- as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  GREEN CHILI QUESO MAC N CHEESE (Meal Prep Cookbook p.29)\nDinner: Lasagn
+ a Bowls (Slow Cooker Cookbook p.42)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1051,11 +1068,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Coo
- kbook p.67)\nLunch: CAJUN CHICKEN ALFREDO (Meal Prep Cookbook p.43)\nDinn
- er: Beef Stroganoff orzo (Slow Cooker Cookbook p.76)\nFreeze portions as 
- you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Cookbook p.67)\nLunch: 
+ CAJUN CHICKEN ALFREDO (Meal Prep Cookbook p.43)\nDinner: Beef Stroganoff 
+ orzo (Slow Cooker Cookbook p.76)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1209,11 +1228,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: Chipotle brisket breakfast burritos (Slow C
- ooker Cookbook p.75)\nLunch: CHICKEN BURRITO BOWLS (Meal Prep Cookbook p.
- 25)\nDinner: French Onion Pasta (Slow Cooker Cookbook p.78)\nFreeze porti
- ons as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: Chipotle brisket breakfast burritos (Slow Cooker Cookbook p.75)
+ \nLunch: CHICKEN BURRITO BOWLS (Meal Prep Cookbook p.25)\nDinner: French 
+ Onion Pasta (Slow Cooker Cookbook p.78)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1359,11 +1380,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Pre
- p Cookbook p.76)\nLunch: ITALIAN MEATBALL PASTA (Meal Prep Cookbook p.34)
- \nDinner: Cheesesteak Pasta (Slow Cooker Cookbook p.79)\nFreeze portions 
- as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Prep Cookbook p.76)\nLu
+ nch: ITALIAN MEATBALL PASTA (Meal Prep Cookbook p.34)\nDinner: Cheesestea
+ k Pasta (Slow Cooker Cookbook p.79)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1513,11 +1536,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal
-  Prep Cookbook p.74)\nLunch: CAJUN CHICKEN MAC N CHEESE (Meal Prep Cookbo
- ok p.17)\nDinner: Red enchilada chicken soup (Slow Cooker Cookbook p.65)\
- nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal Prep Cookbook p.74)
+ \nLunch: CAJUN CHICKEN MAC N CHEESE (Meal Prep Cookbook p.17)\nDinner: Re
+ d enchilada chicken soup (Slow Cooker Cookbook p.65)\nFreeze portions as 
+ you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1665,11 +1691,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookb
- ook p.72)\nLunch: SPICY TACO BOWLS (Meal Prep Cookbook p.55)\nDinner: Chi
- cken Parmesan Pasta (Slow Cooker Cookbook p.61)\nFreeze portions as you g
- o.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookbook p.72)\nLunch: SP
+ ICY TACO BOWLS (Meal Prep Cookbook p.55)\nDinner: Chicken Parmesan Pasta 
+ (Slow Cooker Cookbook p.61)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1822,11 +1850,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: BUTTER CHICKEN RICE BOWLS (Meal Prep Cookbook p.36)\
- nDinner: Slow Cooker Chili (Slow Cooker Cookbook p.48)\nFreeze portions a
- s you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  BUTTER CHICKEN RICE BOWLS (Meal Prep Cookbook p.36)\nDinner: Slow Cooker
+  Chili (Slow Cooker Cookbook p.48)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1944,11 +1974,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: POLLO ASADO BURRITO BOWLS (Meal Prep Cookbook p.38)\
- nDinner: Chicken Bacon Ranch Mac n’ Cheese (Slow Cooker Cookbook p.43)\nF
- reeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  POLLO ASADO BURRITO BOWLS (Meal Prep Cookbook p.38)\nDinner: Chicken Bac
+ on Ranch Mac n’ Cheese (Slow Cooker Cookbook p.43)\nFreeze portions as yo
+ u go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2098,11 +2131,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Coo
- kbook p.67)\nLunch: CHIPOTLE CHICKEN & BACON ALFREDO (Meal Prep Cookbook 
- p.22)\nDinner: Tzatziki chicken & Harissa Spiced Rice (Slow Cooker Cookbo
- ok p.31)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Cookbook p.67)\nLunch: 
+ CHIPOTLE CHICKEN & BACON ALFREDO (Meal Prep Cookbook p.22)\nDinner: Tzatz
+ iki chicken & Harissa Spiced Rice (Slow Cooker Cookbook p.31)\nFreeze por
+ tions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2253,11 +2289,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: Chipotle brisket breakfast burritos (Slow C
- ooker Cookbook p.75)\nLunch: QUESO CHICKEN & RICE (Meal Prep Cookbook p.2
- 3)\nDinner: Honey Chipotle Chicken Burrito Bowls (Slow Cooker Cookbook p.
- 40)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: Chipotle brisket breakfast burritos (Slow Cooker Cookbook p.75)
+ \nLunch: QUESO CHICKEN & RICE (Meal Prep Cookbook p.23)\nDinner: Honey Ch
+ ipotle Chicken Burrito Bowls (Slow Cooker Cookbook p.40)\nFreeze portions
+  as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2405,11 +2444,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Pre
- p Cookbook p.76)\nLunch: CREAMY CHICKEN PESTO PASTA (Meal Prep Cookbook p
- .30)\nDinner: Street taco chicken & chipotle lime rice (Slow Cooker Cookb
- ook p.62)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Prep Cookbook p.76)\nLu
+ nch: CREAMY CHICKEN PESTO PASTA (Meal Prep Cookbook p.30)\nDinner: Street
+  taco chicken & chipotle lime rice (Slow Cooker Cookbook p.62)\nFreeze po
+ rtions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2554,11 +2596,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal
-  Prep Cookbook p.74)\nLunch: EVERYTHING BAGEL CHICKEN ALFREDO (Meal Prep 
- Cookbook p.37)\nDinner: Garlic Butter Chicken Alfredo (Slow Cooker Cookbo
- ok p.28)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal Prep Cookbook p.74)
+ \nLunch: EVERYTHING BAGEL CHICKEN ALFREDO (Meal Prep Cookbook p.37)\nDinn
+ er: Garlic Butter Chicken Alfredo (Slow Cooker Cookbook p.28)\nFreeze por
+ tions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2701,11 +2746,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookb
- ook p.72)\nLunch: CREAMY FAJITA CHICKEN ORZO (Meal Prep Cookbook p.57)\nD
- inner: Green Enchilada Chicken & Rice Soup (Slow Cooker Cookbook p.25)\nF
- reeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookbook p.72)\nLunch: CR
+ EAMY FAJITA CHICKEN ORZO (Meal Prep Cookbook p.57)\nDinner: Green Enchila
+ da Chicken & Rice Soup (Slow Cooker Cookbook p.25)\nFreeze portions as yo
+ u go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2850,11 +2898,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: GREEN CHILI QUESO MAC N CHEESE (Meal Prep Cookbook p
- .29)\nDinner: Lasagna Bowls (Slow Cooker Cookbook p.42)\nFreeze portions 
- as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  GREEN CHILI QUESO MAC N CHEESE (Meal Prep Cookbook p.29)\nDinner: Lasagn
+ a Bowls (Slow Cooker Cookbook p.42)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2999,11 +3049,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Coo
- kbook p.67)\nLunch: CAJUN CHICKEN ALFREDO (Meal Prep Cookbook p.43)\nDinn
- er: Beef Stroganoff orzo (Slow Cooker Cookbook p.76)\nFreeze portions as 
- you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Cookbook p.67)\nLunch: 
+ CAJUN CHICKEN ALFREDO (Meal Prep Cookbook p.43)\nDinner: Beef Stroganoff 
+ orzo (Slow Cooker Cookbook p.76)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3157,11 +3209,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: Chipotle brisket breakfast burritos (Slow C
- ooker Cookbook p.75)\nLunch: CHICKEN BURRITO BOWLS (Meal Prep Cookbook p.
- 25)\nDinner: French Onion Pasta (Slow Cooker Cookbook p.78)\nFreeze porti
- ons as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: Chipotle brisket breakfast burritos (Slow Cooker Cookbook p.75)
+ \nLunch: CHICKEN BURRITO BOWLS (Meal Prep Cookbook p.25)\nDinner: French 
+ Onion Pasta (Slow Cooker Cookbook p.78)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3307,11 +3361,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270607
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Pre
- p Cookbook p.76)\nLunch: ITALIAN MEATBALL PASTA (Meal Prep Cookbook p.34)
- \nDinner: Cheesesteak Pasta (Slow Cooker Cookbook p.79)\nFreeze portions 
- as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Prep Cookbook p.76)\nLu
+ nch: ITALIAN MEATBALL PASTA (Meal Prep Cookbook p.34)\nDinner: Cheesestea
+ k Pasta (Slow Cooker Cookbook p.79)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3461,11 +3517,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal
-  Prep Cookbook p.74)\nLunch: CAJUN CHICKEN MAC N CHEESE (Meal Prep Cookbo
- ok p.17)\nDinner: Red enchilada chicken soup (Slow Cooker Cookbook p.65)\
- nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal Prep Cookbook p.74)
+ \nLunch: CAJUN CHICKEN MAC N CHEESE (Meal Prep Cookbook p.17)\nDinner: Re
+ d enchilada chicken soup (Slow Cooker Cookbook p.65)\nFreeze portions as 
+ you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3613,11 +3672,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookb
- ook p.72)\nLunch: SPICY TACO BOWLS (Meal Prep Cookbook p.55)\nDinner: Chi
- cken Parmesan Pasta (Slow Cooker Cookbook p.61)\nFreeze portions as you g
- o.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookbook p.72)\nLunch: SP
+ ICY TACO BOWLS (Meal Prep Cookbook p.55)\nDinner: Chicken Parmesan Pasta 
+ (Slow Cooker Cookbook p.61)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3770,11 +3831,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: BUTTER CHICKEN RICE BOWLS (Meal Prep Cookbook p.36)\
- nDinner: Slow Cooker Chili (Slow Cooker Cookbook p.48)\nFreeze portions a
- s you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  BUTTER CHICKEN RICE BOWLS (Meal Prep Cookbook p.36)\nDinner: Slow Cooker
+  Chili (Slow Cooker Cookbook p.48)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3892,11 +3955,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: POLLO ASADO BURRITO BOWLS (Meal Prep Cookbook p.38)\
- nDinner: Chicken Bacon Ranch Mac n’ Cheese (Slow Cooker Cookbook p.43)\nF
- reeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  POLLO ASADO BURRITO BOWLS (Meal Prep Cookbook p.38)\nDinner: Chicken Bac
+ on Ranch Mac n’ Cheese (Slow Cooker Cookbook p.43)\nFreeze portions as yo
+ u go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4046,11 +4112,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Coo
- kbook p.67)\nLunch: CHIPOTLE CHICKEN & BACON ALFREDO (Meal Prep Cookbook 
- p.22)\nDinner: Tzatziki chicken & Harissa Spiced Rice (Slow Cooker Cookbo
- ok p.31)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Cookbook p.67)\nLunch: 
+ CHIPOTLE CHICKEN & BACON ALFREDO (Meal Prep Cookbook p.22)\nDinner: Tzatz
+ iki chicken & Harissa Spiced Rice (Slow Cooker Cookbook p.31)\nFreeze por
+ tions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4201,11 +4270,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: Chipotle brisket breakfast burritos (Slow C
- ooker Cookbook p.75)\nLunch: QUESO CHICKEN & RICE (Meal Prep Cookbook p.2
- 3)\nDinner: Honey Chipotle Chicken Burrito Bowls (Slow Cooker Cookbook p.
- 40)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: Chipotle brisket breakfast burritos (Slow Cooker Cookbook p.75)
+ \nLunch: QUESO CHICKEN & RICE (Meal Prep Cookbook p.23)\nDinner: Honey Ch
+ ipotle Chicken Burrito Bowls (Slow Cooker Cookbook p.40)\nFreeze portions
+  as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4353,11 +4425,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Pre
- p Cookbook p.76)\nLunch: CREAMY CHICKEN PESTO PASTA (Meal Prep Cookbook p
- .30)\nDinner: Street taco chicken & chipotle lime rice (Slow Cooker Cookb
- ook p.62)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Prep Cookbook p.76)\nLu
+ nch: CREAMY CHICKEN PESTO PASTA (Meal Prep Cookbook p.30)\nDinner: Street
+  taco chicken & chipotle lime rice (Slow Cooker Cookbook p.62)\nFreeze po
+ rtions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4502,11 +4577,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal
-  Prep Cookbook p.74)\nLunch: EVERYTHING BAGEL CHICKEN ALFREDO (Meal Prep 
- Cookbook p.37)\nDinner: Garlic Butter Chicken Alfredo (Slow Cooker Cookbo
- ok p.28)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal Prep Cookbook p.74)
+ \nLunch: EVERYTHING BAGEL CHICKEN ALFREDO (Meal Prep Cookbook p.37)\nDinn
+ er: Garlic Butter Chicken Alfredo (Slow Cooker Cookbook p.28)\nFreeze por
+ tions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4649,11 +4727,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookb
- ook p.72)\nLunch: CREAMY FAJITA CHICKEN ORZO (Meal Prep Cookbook p.57)\nD
- inner: Green Enchilada Chicken & Rice Soup (Slow Cooker Cookbook p.25)\nF
- reeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookbook p.72)\nLunch: CR
+ EAMY FAJITA CHICKEN ORZO (Meal Prep Cookbook p.57)\nDinner: Green Enchila
+ da Chicken & Rice Soup (Slow Cooker Cookbook p.25)\nFreeze portions as yo
+ u go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4798,11 +4879,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: GREEN CHILI QUESO MAC N CHEESE (Meal Prep Cookbook p
- .29)\nDinner: Lasagna Bowls (Slow Cooker Cookbook p.42)\nFreeze portions 
- as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  GREEN CHILI QUESO MAC N CHEESE (Meal Prep Cookbook p.29)\nDinner: Lasagn
+ a Bowls (Slow Cooker Cookbook p.42)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4947,11 +5030,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Coo
- kbook p.67)\nLunch: CAJUN CHICKEN ALFREDO (Meal Prep Cookbook p.43)\nDinn
- er: Beef Stroganoff orzo (Slow Cooker Cookbook p.76)\nFreeze portions as 
- you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Cookbook p.67)\nLunch: 
+ CAJUN CHICKEN ALFREDO (Meal Prep Cookbook p.43)\nDinner: Beef Stroganoff 
+ orzo (Slow Cooker Cookbook p.76)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5105,11 +5190,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: Chipotle brisket breakfast burritos (Slow C
- ooker Cookbook p.75)\nLunch: CHICKEN BURRITO BOWLS (Meal Prep Cookbook p.
- 25)\nDinner: French Onion Pasta (Slow Cooker Cookbook p.78)\nFreeze porti
- ons as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: Chipotle brisket breakfast burritos (Slow Cooker Cookbook p.75)
+ \nLunch: CHICKEN BURRITO BOWLS (Meal Prep Cookbook p.25)\nDinner: French 
+ Onion Pasta (Slow Cooker Cookbook p.78)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5255,11 +5342,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Pre
- p Cookbook p.76)\nLunch: ITALIAN MEATBALL PASTA (Meal Prep Cookbook p.34)
- \nDinner: Cheesesteak Pasta (Slow Cooker Cookbook p.79)\nFreeze portions 
- as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Prep Cookbook p.76)\nLu
+ nch: ITALIAN MEATBALL PASTA (Meal Prep Cookbook p.34)\nDinner: Cheesestea
+ k Pasta (Slow Cooker Cookbook p.79)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5409,11 +5498,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal
-  Prep Cookbook p.74)\nLunch: CAJUN CHICKEN MAC N CHEESE (Meal Prep Cookbo
- ok p.17)\nDinner: Red enchilada chicken soup (Slow Cooker Cookbook p.65)\
- nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal Prep Cookbook p.74)
+ \nLunch: CAJUN CHICKEN MAC N CHEESE (Meal Prep Cookbook p.17)\nDinner: Re
+ d enchilada chicken soup (Slow Cooker Cookbook p.65)\nFreeze portions as 
+ you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5561,11 +5653,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookb
- ook p.72)\nLunch: SPICY TACO BOWLS (Meal Prep Cookbook p.55)\nDinner: Chi
- cken Parmesan Pasta (Slow Cooker Cookbook p.61)\nFreeze portions as you g
- o.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookbook p.72)\nLunch: SP
+ ICY TACO BOWLS (Meal Prep Cookbook p.55)\nDinner: Chicken Parmesan Pasta 
+ (Slow Cooker Cookbook p.61)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5718,11 +5812,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: BUTTER CHICKEN RICE BOWLS (Meal Prep Cookbook p.36)\
- nDinner: Slow Cooker Chili (Slow Cooker Cookbook p.48)\nFreeze portions a
- s you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  BUTTER CHICKEN RICE BOWLS (Meal Prep Cookbook p.36)\nDinner: Slow Cooker
+  Chili (Slow Cooker Cookbook p.48)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5840,11 +5936,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: POLLO ASADO BURRITO BOWLS (Meal Prep Cookbook p.38)\
- nDinner: Chicken Bacon Ranch Mac n’ Cheese (Slow Cooker Cookbook p.43)\nF
- reeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  POLLO ASADO BURRITO BOWLS (Meal Prep Cookbook p.38)\nDinner: Chicken Bac
+ on Ranch Mac n’ Cheese (Slow Cooker Cookbook p.43)\nFreeze portions as yo
+ u go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5994,11 +6093,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Coo
- kbook p.67)\nLunch: CHIPOTLE CHICKEN & BACON ALFREDO (Meal Prep Cookbook 
- p.22)\nDinner: Tzatziki chicken & Harissa Spiced Rice (Slow Cooker Cookbo
- ok p.31)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Cookbook p.67)\nLunch: 
+ CHIPOTLE CHICKEN & BACON ALFREDO (Meal Prep Cookbook p.22)\nDinner: Tzatz
+ iki chicken & Harissa Spiced Rice (Slow Cooker Cookbook p.31)\nFreeze por
+ tions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6149,11 +6251,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: Chipotle brisket breakfast burritos (Slow C
- ooker Cookbook p.75)\nLunch: QUESO CHICKEN & RICE (Meal Prep Cookbook p.2
- 3)\nDinner: Honey Chipotle Chicken Burrito Bowls (Slow Cooker Cookbook p.
- 40)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: Chipotle brisket breakfast burritos (Slow Cooker Cookbook p.75)
+ \nLunch: QUESO CHICKEN & RICE (Meal Prep Cookbook p.23)\nDinner: Honey Ch
+ ipotle Chicken Burrito Bowls (Slow Cooker Cookbook p.40)\nFreeze portions
+  as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6301,11 +6406,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Pre
- p Cookbook p.76)\nLunch: CREAMY CHICKEN PESTO PASTA (Meal Prep Cookbook p
- .30)\nDinner: Street taco chicken & chipotle lime rice (Slow Cooker Cookb
- ook p.62)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Prep Cookbook p.76)\nLu
+ nch: CREAMY CHICKEN PESTO PASTA (Meal Prep Cookbook p.30)\nDinner: Street
+  taco chicken & chipotle lime rice (Slow Cooker Cookbook p.62)\nFreeze po
+ rtions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6450,11 +6558,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal
-  Prep Cookbook p.74)\nLunch: EVERYTHING BAGEL CHICKEN ALFREDO (Meal Prep 
- Cookbook p.37)\nDinner: Garlic Butter Chicken Alfredo (Slow Cooker Cookbo
- ok p.28)\nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal Prep Cookbook p.74)
+ \nLunch: EVERYTHING BAGEL CHICKEN ALFREDO (Meal Prep Cookbook p.37)\nDinn
+ er: Garlic Butter Chicken Alfredo (Slow Cooker Cookbook p.28)\nFreeze por
+ tions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6597,11 +6708,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookb
- ook p.72)\nLunch: CREAMY FAJITA CHICKEN ORZO (Meal Prep Cookbook p.57)\nD
- inner: Green Enchilada Chicken & Rice Soup (Slow Cooker Cookbook p.25)\nF
- reeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookbook p.72)\nLunch: CR
+ EAMY FAJITA CHICKEN ORZO (Meal Prep Cookbook p.57)\nDinner: Green Enchila
+ da Chicken & Rice Soup (Slow Cooker Cookbook p.25)\nFreeze portions as yo
+ u go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6746,11 +6860,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271114
 DTEND;VALUE=DATE:20271115
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: GREEN CHILI QUESO MAC N CHEESE (Meal Prep Cookbook p
- .29)\nDinner: Lasagna Bowls (Slow Cooker Cookbook p.42)\nFreeze portions 
- as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  GREEN CHILI QUESO MAC N CHEESE (Meal Prep Cookbook p.29)\nDinner: Lasagn
+ a Bowls (Slow Cooker Cookbook p.42)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6895,11 +7011,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271121
 DTEND;VALUE=DATE:20271122
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Coo
- kbook p.67)\nLunch: CAJUN CHICKEN ALFREDO (Meal Prep Cookbook p.43)\nDinn
- er: Beef Stroganoff orzo (Slow Cooker Cookbook p.76)\nFreeze portions as 
- you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: CHEESY EGG BREAKFAST BURRITO (Meal Prep Cookbook p.67)\nLunch: 
+ CAJUN CHICKEN ALFREDO (Meal Prep Cookbook p.43)\nDinner: Beef Stroganoff 
+ orzo (Slow Cooker Cookbook p.76)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7053,11 +7171,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271128
 DTEND;VALUE=DATE:20271129
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: Chipotle brisket breakfast burritos (Slow C
- ooker Cookbook p.75)\nLunch: CHICKEN BURRITO BOWLS (Meal Prep Cookbook p.
- 25)\nDinner: French Onion Pasta (Slow Cooker Cookbook p.78)\nFreeze porti
- ons as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: Chipotle brisket breakfast burritos (Slow Cooker Cookbook p.75)
+ \nLunch: CHICKEN BURRITO BOWLS (Meal Prep Cookbook p.25)\nDinner: French 
+ Onion Pasta (Slow Cooker Cookbook p.78)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7203,11 +7323,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Pre
- p Cookbook p.76)\nLunch: ITALIAN MEATBALL PASTA (Meal Prep Cookbook p.34)
- \nDinner: Cheesesteak Pasta (Slow Cooker Cookbook p.79)\nFreeze portions 
- as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: SAUSAGE EGG AND CHEESE SANDWICHES (Meal Prep Cookbook p.76)\nLu
+ nch: ITALIAN MEATBALL PASTA (Meal Prep Cookbook p.34)\nDinner: Cheesestea
+ k Pasta (Slow Cooker Cookbook p.79)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7357,11 +7479,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal
-  Prep Cookbook p.74)\nLunch: CAJUN CHICKEN MAC N CHEESE (Meal Prep Cookbo
- ok p.17)\nDinner: Red enchilada chicken soup (Slow Cooker Cookbook p.65)\
- nFreeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: STREET TACO CHICKEN BREAKFAST BURRITO (Meal Prep Cookbook p.74)
+ \nLunch: CAJUN CHICKEN MAC N CHEESE (Meal Prep Cookbook p.17)\nDinner: Re
+ d enchilada chicken soup (Slow Cooker Cookbook p.65)\nFreeze portions as 
+ you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7509,11 +7634,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271219
 DTEND;VALUE=DATE:20271220
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookb
- ook p.72)\nLunch: SPICY TACO BOWLS (Meal Prep Cookbook p.55)\nDinner: Chi
- cken Parmesan Pasta (Slow Cooker Cookbook p.61)\nFreeze portions as you g
- o.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: FRITTATA BREAKFAST BURRITO (Meal Prep Cookbook p.72)\nLunch: SP
+ ICY TACO BOWLS (Meal Prep Cookbook p.55)\nDinner: Chicken Parmesan Pasta 
+ (Slow Cooker Cookbook p.61)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7666,11 +7793,13 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20271226
 DTEND;VALUE=DATE:20271227
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: BUTTER CHICKEN RICE BOWLS (Meal Prep Cookbook p.36)\
- nDinner: Slow Cooker Chili (Slow Cooker Cookbook p.48)\nFreeze portions a
- s you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  BUTTER CHICKEN RICE BOWLS (Meal Prep Cookbook p.36)\nDinner: Slow Cooker
+  Chili (Slow Cooker Cookbook p.48)\nFreeze portions as you go.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7788,11 +7917,14 @@ DTSTAMP:20261227T000000Z
 DTSTART;VALUE=DATE:20280102
 DTEND;VALUE=DATE:20280103
 SUMMARY:Meal prep + weekly check-in
-DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts. The
- n prep next week:\nBreakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Co
- okbook p.61)\nLunch: POLLO ASADO BURRITO BOWLS (Meal Prep Cookbook p.38)\
- nDinner: Chicken Bacon Ranch Mac n’ Cheese (Slow Cooker Cookbook p.43)\nF
- reeze portions as you go.
+DESCRIPTION:Check-in: average weigh-in\, waist\, protein days\, lifts.\nTa
+ rgets (6'3"\, 275 lb start): about 3\,000 kcal and 200 g protein a day.\n
+ Goal pace: lose 1.5-2.5 lb a week. Slower for 2 weeks in a row: cut 200 k
+ cal. Faster\, or lifts dropping: add 200 kcal.\n\nThen prep next week:\nB
+ reakfast: MEAT LOVERS BREAKFAST BURRITO (Meal Prep Cookbook p.61)\nLunch:
+  POLLO ASADO BURRITO BOWLS (Meal Prep Cookbook p.38)\nDinner: Chicken Bac
+ on Ranch Mac n’ Cheese (Slow Cooker Cookbook p.43)\nFreeze portions as yo
+ u go.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
